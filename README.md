@@ -2,7 +2,7 @@
 
 I build custom websites, online stores, apps and automations at [**Digital Frameworks**](https://www.digitalframeworks.es/), a web development agency in Tenerife, Spain. Most of what I ship is TypeScript and Python.
 
-**Have a project in mind?** [Get a quote](https://www.digitalframeworks.es/) or write to [hello@digitalframeworks.es](mailto:hello@digitalframeworks.es), in English or Spanish.
+**Have a project in mind?** [Get a quote](https://www.digitalframeworks.es/contacto) or write to [hello@digitalframeworks.es](mailto:hello@digitalframeworks.es), in English or Spanish.
 
 ## Projects
 
@@ -78,4 +78,11 @@ I build custom websites, online stores, apps and automations at [**Digital Frame
 
 ## Contact
 
-[Website](https://www.digitalframeworks.es/) · [LinkedIn](https://www.linkedin.com/in/doradorodriguez) · [Discord](https://discord.gg/pqfUb6zKSr) · [Email](mailto:hello@digitalframeworks.es)
+<a href="https://www.digitalframeworks.es/contacto"><img src="assets/contact.svg" alt="Let's talk about your project. Get a quote." width="100%"></a>
+
+<p align="center">
+<a href="https://www.digitalframeworks.es/"><img src="assets/link-website.svg" alt="Website" height="52"></a>
+<a href="https://www.linkedin.com/in/doradorodriguez"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="52"></a>
+<a href="https://discord.gg/pqfUb6zKSr"><img src="assets/link-discord.svg" alt="Discord" height="52"></a>
+<a href="mailto:hello@digitalframeworks.es"><img src="assets/link-email.svg" alt="Email" height="52"></a>
+</p>
