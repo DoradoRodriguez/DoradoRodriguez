@@ -1,41 +1,49 @@
 <a href="https://www.digitalframeworks.es/"><img src="assets/header.svg" alt="Luis Dorado. Make it happen." width="100%"></a>
 
-Desarrollo webs, tiendas online, apps y automatizaciones a medida en [**Digital Frameworks**](https://www.digitalframeworks.es/), una agencia de Tenerife que trabaja con empresas de Canarias y de toda España. Mi lenguaje de cabecera es Python; ahora estoy ampliando con TypeScript.
+I build custom websites, online stores, apps and automations at [**Digital Frameworks**](https://www.digitalframeworks.es/), a web development agency in Tenerife that works with companies across the Canary Islands and the rest of Spain. Most of what I ship is TypeScript and Python.
 
-**¿Tienes un proyecto en mente?** [Pide presupuesto](https://www.digitalframeworks.es/) o escríbeme a [hello@digitalframeworks.es](mailto:hello@digitalframeworks.es).
+**Have a project in mind?** [Get a quote](https://www.digitalframeworks.es/) or write to [hello@digitalframeworks.es](mailto:hello@digitalframeworks.es), in English or Spanish.
 
-## Proyectos
+## Projects
+
+### [BindSheet](https://www.bindsheet.com/)
+
+<a href="https://www.bindsheet.com/"><img src="assets/bindsheet.png" alt="BindSheet, an interactive cheat sheet for flight sim joysticks" width="640"></a>
+
+Turns your Star Citizen, Elite Dangerous and DCS World joystick bindings into an interactive, printable cheat sheet drawn on your own hardware. Edit it in the browser with no account, export it back to the game or share it with a link. There is also an MCP server, so an AI agent can build the sheet for you.
+
+TypeScript, React, Astro, Fastify and SQLite.
 
 ### [VSCode Typing Simulator](https://github.com/DoradoRodriguez/VSCodeTypingSimulator)
 
-<a href="https://github.com/DoradoRodriguez/VSCodeTypingSimulator"><img src="https://raw.githubusercontent.com/DoradoRodriguez/VSCodeTypingSimulator/HEAD/media/banner.gif" alt="Código escribiéndose solo en una ventana de VS Code sobre un escritorio de Windows XP" width="560"></a>
+<a href="https://github.com/DoradoRodriguez/VSCodeTypingSimulator"><img src="https://raw.githubusercontent.com/DoradoRodriguez/VSCodeTypingSimulator/HEAD/media/banner.gif" alt="Code typing itself in a VS Code window on a Windows XP desktop" width="480"></a>
 
-Convierte un archivo de código en un vídeo donde se escribe solo, letra a letra, en una ventana estilo VS Code. Python, Pygame y OpenCV.
+Turns a source file into a video of the code typing itself, character by character, in a VS Code style window. Python, Pygame and OpenCV.
 
-### [Conversor PDF](https://github.com/DoradoRodriguez/ConversorPDF)
+### [PDF Converter](https://github.com/DoradoRodriguez/ConversorPDF)
 
-Aplicación de escritorio que pasa archivos de texto a PDF. Se compila en un único ejecutable que no necesita instalación. Python y Tkinter.
+Desktop app that converts text files to PDF. It builds into a single executable with nothing to install. Python and Tkinter.
 
 ### [anotherAlbionBot](https://github.com/DoradoRodriguez/anotherAlbionBot)
 
-Bot de Discord que consulta los precios y el histórico del mercado de Albion Online. Python y discord.py.
+Discord bot that looks up Albion Online market prices and price history. Python and discord.py.
 
 ### [Web Juegos](https://github.com/DoradoRodriguez/Web-juegos)
 
-Galería colaborativa de juegos clásicos para el navegador. Mi parte: Snake y Space Invaders. JavaScript, HTML y CSS.
+Collaborative gallery of classic browser games. I built Snake and Space Invaders. JavaScript, HTML and CSS.
 
-## Con qué trabajo
+## Tech stack
 
 | | |
 |:--|:--|
-| **Lenguajes** | Python, JavaScript, TypeScript |
-| **Web** | Django, Node.js |
-| **Datos** | PostgreSQL, MySQL, MariaDB, MongoDB, SQLite |
-| **Infraestructura** | Linux, Git, AWS, Amplify, Heroku |
-| **Automatización y diseño** | Selenium, Figma |
+| **Languages** | TypeScript, Python, JavaScript, Lua, SQL, Bash, HTML, CSS |
+| **Frontend** | React, Astro, Vue, Nuxt, Tailwind CSS, Vite, PixiJS |
+| **Backend** | Node.js, Fastify, Express, Django, FastAPI, Celery |
+| **Databases** | PostgreSQL, SQLite, Redis, MongoDB, MySQL, MariaDB, Firebase |
+| **Infrastructure** | Docker, Linux, Caddy, Nginx, GitHub Actions, Vercel, AWS, Amplify, Heroku |
+| **Automation and AI** | MCP servers, n8n, Discord and Telegram bots, Selenium |
+| **Tools** | Git, Vitest, pytest, Figma |
 
-## Contacto
+## Contact
 
-[Web](https://www.digitalframeworks.es/) · [LinkedIn](https://www.linkedin.com/in/doradorodriguez) · [Discord](https://discord.gg/pqfUb6zKSr) · [Email](mailto:hello@digitalframeworks.es)
-
-<sub>🇬🇧 I'm Luis, a developer from Tenerife, Spain. I build websites, online stores, apps and automations at Digital Frameworks. Feel free to write to me in English.</sub>
+[Website](https://www.digitalframeworks.es/) · [LinkedIn](https://www.linkedin.com/in/doradorodriguez) · [Discord](https://discord.gg/pqfUb6zKSr) · [Email](mailto:hello@digitalframeworks.es)
