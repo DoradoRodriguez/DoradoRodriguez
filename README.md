@@ -1,20 +1,41 @@
-<h1 align="center">Hi 👋, I'm Luis</h1>
-<h3 align="center">A passionate python developer from Spain</h3>
+<a href="https://www.digitalframeworks.es/"><img src="assets/header.svg" alt="Luis Dorado. Make it happen." width="100%"></a>
 
-- 🔭 I’m currently working on [Digital Frameworks](https://www.digitalframeworks.es/)
+Desarrollo webs, tiendas online, apps y automatizaciones a medida en [**Digital Frameworks**](https://www.digitalframeworks.es/), una agencia de Tenerife que trabaja con empresas de Canarias y de toda España. Mi lenguaje de cabecera es Python; ahora estoy ampliando con TypeScript.
 
-- 🌱 I’m currently learning **JavaScript - TypeScript**
+**¿Tienes un proyecto en mente?** [Pide presupuesto](https://www.digitalframeworks.es/) o escríbeme a [hello@digitalframeworks.es](mailto:hello@digitalframeworks.es).
 
-- 👨‍💻 All of my projects are available at [My Profile](https://github.com/DoradoRodriguez)
+## Proyectos
 
-- 💬 Ask me about **Python**
+### [VSCode Typing Simulator](https://github.com/DoradoRodriguez/VSCodeTypingSimulator)
 
-- 📫 How to reach me **calipopa@proton.me**
+<a href="https://github.com/DoradoRodriguez/VSCodeTypingSimulator"><img src="https://raw.githubusercontent.com/DoradoRodriguez/VSCodeTypingSimulator/HEAD/media/banner.gif" alt="Código escribiéndose solo en una ventana de VS Code sobre un escritorio de Windows XP" width="560"></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://discord.gg/pqfUb6zKSr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="66aSecUWta" height="30" width="40" /></a>
-</p>
+Convierte un archivo de código en un vídeo donde se escribe solo, letra a letra, en una ventana estilo VS Code. Python, Pygame y OpenCV.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+### [Conversor PDF](https://github.com/DoradoRodriguez/ConversorPDF)
+
+Aplicación de escritorio que pasa archivos de texto a PDF. Se compila en un único ejecutable que no necesita instalación. Python y Tkinter.
+
+### [anotherAlbionBot](https://github.com/DoradoRodriguez/anotherAlbionBot)
+
+Bot de Discord que consulta los precios y el histórico del mercado de Albion Online. Python y discord.py.
+
+### [Web Juegos](https://github.com/DoradoRodriguez/Web-juegos)
+
+Galería colaborativa de juegos clásicos para el navegador. Mi parte: Snake y Space Invaders. JavaScript, HTML y CSS.
+
+## Con qué trabajo
+
+| | |
+|:--|:--|
+| **Lenguajes** | Python, JavaScript, TypeScript |
+| **Web** | Django, Node.js |
+| **Datos** | PostgreSQL, MySQL, MariaDB, MongoDB, SQLite |
+| **Infraestructura** | Linux, Git, AWS, Amplify, Heroku |
+| **Automatización y diseño** | Selenium, Figma |
+
+## Contacto
+
+[Web](https://www.digitalframeworks.es/) · [LinkedIn](https://www.linkedin.com/in/doradorodriguez) · [Discord](https://discord.gg/pqfUb6zKSr) · [Email](mailto:hello@digitalframeworks.es)
+
+<sub>🇬🇧 I'm Luis, a developer from Tenerife, Spain. I build websites, online stores, apps and automations at Digital Frameworks. Feel free to write to me in English.</sub>
